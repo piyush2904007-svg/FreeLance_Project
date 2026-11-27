@@ -1,0 +1,7 @@
+# Maven build output
+target/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
